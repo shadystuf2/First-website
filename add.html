@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-US">
+    <head>
+        <meta charset="utf-8">
+        <meta name="author" content="Shady">
+        <meta name="name" content="addproject">
+        <meta name="viewport" content="width=device-width" />
+        <link rel="icon" href="images/eviliconn.png" type="image/x-icon" /> 
+        <title>Add new project wondow</title>
+    </head>
+    <body>
+        <header>
+            <a href="../index.html" class="back-btn">Back to gallery</a>
+            <h2>Add new project</h2>
+        </header>
+        <section>
+            <form>
+                <p>
+                    <label for="title">Add title</la    bel>
+                    <textarea id="title" name="title" rows="1"></textarea>
+                </p>
+                <p>
+                    <label for="description">Add description</label>
+                    <textarea id="description" name="description" rows="7"></textarea>
+                </p>
+
+                <legend>Select status:</legend>
+                <p> 
+                    <input
+                    type="radio"
+                    id="status1"
+                    name="status"
+                    value="NotStarted" />
+                    <label for="status1">Not started</label> 
+
+                    <input
+                    type="radio"
+                    id="status2"
+                    name="status"
+                    value="InProgress" />
+                    <label for="status2">In Progress</label> 
+
+                    <input
+                    type="radio"
+                    id="status3"
+                    name="status"
+                    value="Finished" />
+                    <label for="status3">Finished</label> 
+                </p>
+                <button>Submit</button>
+            </form>
+        </section>
+    </body>
+</html>
