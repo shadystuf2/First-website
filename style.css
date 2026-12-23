@@ -1,0 +1,33 @@
+/*Text customization*/
+h1 {
+    color: rgb(255, 255, 255);
+}
+h2 {
+    color: #b40f0f;
+}
+h3 {
+    color: rgb(0, 255, 89);
+}
+p {
+    color: white;
+}
+ul {
+    color: white;
+}
+/*Link customization*/
+a:link {
+    color: rgb(242, 122, 142);
+}
+a:hover {
+    text-decoration: none;
+}
+a:visited {
+    color: rgb(255, 123, 123);
+}
+
+/*Background customization*/
+body {
+    background-color: rgb(14, 16, 20);
+    padding: 10px 15px 15px 5px;
+    font-family: 'Courier New', monospace;
+}
