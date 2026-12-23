@@ -15,14 +15,29 @@ ul {
     color: white;
 }
 /*Link customization*/
-a:link {
-    color: rgb(242, 122, 142);
-}
-a:hover {
+.btn {
+    background-color: rgb(74, 5, 5); 
+    color: white;
     text-decoration: none;
+    padding: 0.5em 2em;
+    display: inline-block;
+    margin-bottom: 5px;
 }
-a:visited {
-    color: rgb(255, 123, 123);
+
+.btn:hover {
+    background-color: rgb(175, 72, 72);
+}
+
+.ref-link {
+    color: rgb(32, 97, 170);
+}
+.ref-link:hover {
+    color: rgb(117, 167, 224);
+}
+button {
+    font-family:'Courier New', monospace;
+    border: none;
+    margin: 20px;
 }
 
 /*Background customization*/
@@ -30,4 +45,34 @@ body {
     background-color: rgb(14, 16, 20);
     padding: 10px 15px 15px 5px;
     font-family: 'Courier New', monospace;
+    max-width: 1200px;
+    margin: 0 auto;  
+}
+header {
+    padding: 24px 0px;
+}
+/* Input */
+textarea {
+    width: 100%;
+    background-color:rgb(56, 68, 92);
+    border: none;
+    margin: 7px 0px;
+    color: white;
+}
+
+.card{
+    border: 1px solid rgb(118, 184, 238);
+    padding: 20px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.card img{
+    border: 2px solid red;
+    height: 300px;
+    width: auto;
+    max-width: 100%;
+    object-fit: cover;
+    object-position: top;
+    
 }
